@@ -1,0 +1,7 @@
+torch
+datasets
+tokenizers
+torchmetrics
+tensorboard
+tqdm
+matplotlib
